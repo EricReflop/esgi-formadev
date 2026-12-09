@@ -1,0 +1,13 @@
+{
+  "catalogue": [
+    { "id": "javascript-moderne", "titre": "JavaScript moderne", "categorie": "front", "niveau": "Débutant", "heures": 21, "prix": 690 },
+    { "id": "react", "titre": "React : créer des interfaces", "categorie": "front", "niveau": "Intermédiaire", "heures": 28, "prix": 990 },
+    { "id": "typescript", "titre": "TypeScript en pratique", "categorie": "front", "niveau": "Intermédiaire", "heures": 14, "prix": 590 },
+    { "id": "nodejs-api", "titre": "API REST avec Node.js", "categorie": "back", "niveau": "Intermédiaire", "heures": 21, "prix": 850 },
+    { "id": "python-dev", "titre": "Python pour le développement", "categorie": "back", "niveau": "Débutant", "heures": 21, "prix": 650 },
+    { "id": "sql", "titre": "SQL et modélisation", "categorie": "back", "niveau": "Débutant", "heures": 14, "prix": 490 },
+    { "id": "git-github", "titre": "Git et GitHub en équipe", "categorie": "ops", "niveau": "Débutant", "heures": 7, "prix": 290 },
+    { "id": "tests-js", "titre": "Tests automatisés en JavaScript", "categorie": "ops", "niveau": "Intermédiaire", "heures": 14, "prix": 620 },
+    { "id": "docker-cicd", "titre": "Docker et CI/CD", "categorie": "ops", "niveau": "Avancé", "heures": 21, "prix": 890 }
+  ]
+}
